@@ -8,7 +8,7 @@ Large-Scale SDPs**
 Hongpei Li, Huikang Liu, Dongdong Ge, and Yinyu Ye, 2026.
 
 [Read on arXiv](https://arxiv.org/abs/2607.17933){ .md-button .md-button--primary }
-[View source code](https://github.com/Lhongpei/CARDAL){ .md-button }
+[View source code](https://github.com/HongpeiLi/CARDAL){ .md-button }
 
 ## BibTeX
 
@@ -26,7 +26,7 @@ Hongpei Li, Huikang Liu, Dongdong Ge, and Yinyu Ye, 2026.
 ```
 
 Machine-readable metadata is available in
-[`CITATION.cff`](https://github.com/Lhongpei/CARDAL/blob/main/CITATION.cff).
+[`CITATION.cff`](https://github.com/HongpeiLi/CARDAL/blob/main/CITATION.cff).
 GitHub's **Cite this repository** control reads this file directly.
 
 ## Authors
@@ -39,5 +39,5 @@ GitHub's **Cite this repository** control reads this file directly.
 ## Software license
 
 CARDAL is released under the
-[Apache License 2.0](https://github.com/Lhongpei/CARDAL/blob/main/LICENSE).
+[Apache License 2.0](https://github.com/HongpeiLi/CARDAL/blob/main/LICENSE).
 

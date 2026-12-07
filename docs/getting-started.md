@@ -47,7 +47,7 @@ python -c "import cardal; print(cardal.Model.default_params())"
 Clone and build with the default configuration:
 
 ```bash
-git clone https://github.com/Lhongpei/CARDAL.git
+git clone https://github.com/HongpeiLi/CARDAL.git
 cd CARDAL
 cmake -S . -B build
 cmake --build build -j

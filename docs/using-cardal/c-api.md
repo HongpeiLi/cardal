@@ -1,7 +1,7 @@
 # C API
 
 CARDAL exposes a C-compatible ABI in
-[`include/cardal.h`](https://github.com/Lhongpei/CARDAL/blob/main/include/cardal.h).
+[`include/cardal.h`](https://github.com/HongpeiLi/CARDAL/blob/main/include/cardal.h).
 It uses POD parameter structs and opaque problem and result handles.
 
 ## Minimal solve

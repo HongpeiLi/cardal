@@ -18,14 +18,14 @@ solver, and distributed multi-GPU execution.
 <div class="cardal-badges">
   <a href="https://pypi.org/project/cardal/"><img alt="PyPI version" src="https://badge.fury.io/py/cardal.svg"></a>
   <a href="https://arxiv.org/abs/2607.17933"><img alt="arXiv paper" src="https://img.shields.io/badge/arXiv-2607.17933-b31b1b.svg"></a>
-  <a href="https://github.com/Lhongpei/CARDAL/blob/main/LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache_2.0-245a78.svg"></a>
-  <a href="https://github.com/Lhongpei/CARDAL"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-CARDAL-173f35.svg"></a>
+  <a href="https://github.com/HongpeiLi/CARDAL/blob/main/LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache_2.0-245a78.svg"></a>
+  <a href="https://github.com/HongpeiLi/CARDAL"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-CARDAL-173f35.svg"></a>
 </div>
 
 <div class="cardal-actions">
   <a class="md-button md-button--primary" href="getting-started/">Get started</a>
   <a class="md-button" href="parameters/">View parameters</a>
-  <a class="md-button" href="https://github.com/Lhongpei/CARDAL">Source code</a>
+  <a class="md-button" href="https://github.com/HongpeiLi/CARDAL">Source code</a>
 </div>
 
 </section>

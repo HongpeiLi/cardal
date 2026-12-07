@@ -1,8 +1,8 @@
 site_name: CARDAL
 site_description: Documentation for the CARDAL GPU low-rank SDP solver
-site_url: https://lhongpei.github.io/CARDAL/
-repo_name: Lhongpei/CARDAL
-repo_url: https://github.com/Lhongpei/CARDAL
+site_url: https://hongpeili.github.io/CARDAL/
+repo_name: HongpeiLi/CARDAL
+repo_url: https://github.com/HongpeiLi/CARDAL
 edit_uri: edit/main/docs/
 copyright: Copyright 2026 Hongpei Li
 
@@ -85,7 +85,7 @@ extra_javascript:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/Lhongpei/CARDAL
+      link: https://github.com/HongpeiLi/CARDAL
       name: CARDAL on GitHub
     - icon: material/file-document-outline
       link: https://arxiv.org/abs/2607.17933

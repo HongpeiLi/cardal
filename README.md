@@ -1,6 +1,6 @@
 # CARDAL: A Curvature-Aware Rank-Adaptive Distributed Augmented-Lagrangian Solver for Large-Scale SDPs
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Documentation](https://img.shields.io/badge/docs-GitHub_Pages-173f35.svg)](https://lhongpei.github.io/CARDAL/) [![PyPI version](https://badge.fury.io/py/cardal.svg)](https://pypi.org/project/cardal/) [![arXiv](https://img.shields.io/badge/arXiv-2607.17933-b31b1b.svg)](https://arxiv.org/abs/2607.17933) [![Distributed](https://img.shields.io/badge/Multiple_GPUs-optional-brightgreen.svg)](https://www.open-mpi.org/) [![SDPLIB](https://img.shields.io/badge/Input-SDPA%20%7C%20SeDuMi%20%7C%20SDPT3-lightgrey.svg)](https://github.com/vsdp/SDPLIB) [![Interface](https://img.shields.io/badge/Interface-Python%20%7C%20C-lightyellow.svg)](https://lhongpei.github.io/CARDAL/using-cardal/python/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Documentation](https://img.shields.io/badge/docs-GitHub_Pages-173f35.svg)](https://hongpeili.github.io/CARDAL/) [![PyPI version](https://badge.fury.io/py/cardal.svg)](https://pypi.org/project/cardal/) [![arXiv](https://img.shields.io/badge/arXiv-2607.17933-b31b1b.svg)](https://arxiv.org/abs/2607.17933) [![Distributed](https://img.shields.io/badge/Multiple_GPUs-optional-brightgreen.svg)](https://www.open-mpi.org/) [![SDPLIB](https://img.shields.io/badge/Input-SDPA%20%7C%20SeDuMi%20%7C%20SDPT3-lightgrey.svg)](https://github.com/vsdp/SDPLIB) [![Interface](https://img.shields.io/badge/Interface-Python%20%7C%20C-lightyellow.svg)](https://hongpeili.github.io/CARDAL/using-cardal/python/)
 
 **CARDAL** is an open-source GPU low-rank solver for large-scale semidefinite programs with distributed multi-GPU support. It operates on a Burer-Monteiro low-rank factorization and targets semidefinite programs whose optimal solutions are (or are expected to be) low-rank.
 
@@ -56,7 +56,7 @@ When multiple CUDA versions are installed, select one with `CUDACXX`, for exampl
 Multi-GPU support (MPI + NCCL) is **enabled by default**; add `-DENABLE_MPI=OFF` for a single-GPU-only binary. If the default `nvcc` is outdated or missing, prefix the first `cmake` invocation with `CUDACXX=/path/to/nvcc`.
 
 ```bash
-git clone https://github.com/Lhongpei/CARDAL.git
+git clone https://github.com/HongpeiLi/CARDAL.git
 cd CARDAL
 cmake -S . -B build
 cmake --build build --clean-first

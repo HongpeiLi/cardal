@@ -6,8 +6,8 @@ authors:
     given-names: Hongpei
     email: ishongpeili@gmail.com
 license: Apache-2.0
-repository-code: "https://github.com/Lhongpei/CARDAL"
-url: "https://github.com/Lhongpei/CARDAL"
+repository-code: "https://github.com/HongpeiLi/CARDAL"
+url: "https://github.com/HongpeiLi/CARDAL"
 preferred-citation:
   type: article
   title: "A Curvature-Aware Rank-Adaptive Distributed Augmented-Lagrangian Solver for Large-Scale SDPs"

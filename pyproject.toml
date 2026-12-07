@@ -36,10 +36,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Lhongpei/CARDAL"
-Repository = "https://github.com/Lhongpei/CARDAL"
-Issues = "https://github.com/Lhongpei/CARDAL/issues"
-Documentation = "https://lhongpei.github.io/CARDAL/"
+Homepage = "https://github.com/HongpeiLi/CARDAL"
+Repository = "https://github.com/HongpeiLi/CARDAL"
+Issues = "https://github.com/HongpeiLi/CARDAL/issues"
+Documentation = "https://hongpeili.github.io/CARDAL/"
 Paper = "https://arxiv.org/abs/2607.17933"
 
 [project.optional-dependencies]
